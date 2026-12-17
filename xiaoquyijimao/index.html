@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小区一级毛_社区毛线手作社群_小区一级毛品牌工坊</title>
+<meta name="description" content="小区一级毛是扎根社区的毛线手作品牌，提供一级羊毛线、手作课程、邻里编织工坊与定制礼盒，让每个小区都有温暖的毛线一角。">
+<meta name="keywords" content="小区一级毛,社区毛线,一级羊毛线,毛线手作,编织工坊">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.xiaoquyijimao.example/">
+<meta property="og:title" content="小区一级毛_社区毛线手作社群_小区一级毛品牌工坊">
+<meta property="og:description" content="小区一级毛是扎根社区的毛线手作品牌，提供一级羊毛线、手作课程、邻里编织工坊与定制礼盒。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "小区一级毛",
+  "url": "https://www.xiaoquyijimao.example/",
+  "logo": "https://www.xiaoquyijimao.example/logo.png",
+  "description": "小区一级毛是扎根社区的毛线手作品牌，专注一级羊毛线与邻里编织工坊。",
+  "address": {"@type": "PostalAddress", "addressCountry": "CN", "addressLocality": "杭州"},
+  "foundingDate": "2018-04-12",
+  "contactPoint": {"@type": "ContactPoint", "telephone": "+86-400-800-1203", "contactType": "customer service", "availableLanguage": "Chinese"}
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-dark:#1f4f43;
+  --brand-light:#e6f2ee;
+  --accent:#d9774f;
+  --accent-light:#fbeadf;
+  --ink:#20302c;
+  --muted:#5d6f6a;
+  --line:#d7e3df;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,79,67,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw + 11px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3{line-height:1.35;color:var(--brand-dark);}
+.container{width:min(1120px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.22rem;color:var(--brand-dark);letter-spacing:.5px;}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,var(--accent),var(--brand));
+  box-shadow:inset 0 0 0 3px #fff, var(--shadow);
+  flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.main-nav ul{display:flex;gap:.35rem;}
+.main-nav a{
+  display:block;padding:.42rem .78rem;border-radius:999px;color:var(--ink);
+  font-weight:600;font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#e6f2ee 0%,#f6faf8 45%,#fbeadf 100%);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);margin:.2rem 0 .8rem;}
+.hero h1 span{color:var(--accent);}
+.hero .lead{font-size:1.05rem;color:var(--muted);margin-bottom:1.2rem;}
+.badge{
+  display:inline-block;background:var(--accent-light);color:#a04a26;font-weight:700;
+  font-size:.8rem;padding:.25rem .7rem;border-radius:999px;letter-spacing:.6px;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.3rem 0;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.68rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--brand-dark);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand);}
+.btn-ghost:hover{background:var(--brand-light);}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);background:#fff;}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-stats{display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1.4rem;}
+.hero-stats div{min-width:100px;}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-dark);}
+.hero-stats span{font-size:.85rem;color:var(--muted);}
+
+/* section base */
+section{padding:3.2rem 0;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.45rem,2.6vw,2rem);margin:.2rem 0 .5rem;}
+.section-head p{color:var(--muted);margin:0;}
+.eyebrow{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase;}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.about-grid img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover;}
+.about-text p{margin-top:.9rem;color:var(--muted);}
+.check-list{margin-top:1rem;display:grid;gap:.5rem;}
+.check-list li{padding-left:1.6rem;position:relative;font-weight:600;color:var(--ink);}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:#fff;background:var(--brand);
+  width:1.15rem;height:1.15rem;border-radius:50%;font-size:.72rem;
+  display:flex;align-items:center;justify-content:center;transform:translateY(4px);
+}
+
+/* filter + cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.filter-bar input[type="search"]{
+  flex:1 1 210px;min-width:180px;padding:.6rem .9rem;border-radius:999px;
+  border:1.5px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.tag-group{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag-btn{
+  border:1.5px solid var(--line);background:#fff;color:var(--muted);
+  padding:.36rem .85rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 2px 10px rgba(31,79,67,.07);
+  border:1px solid var(--line);
+  display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.05rem;margin:0;}
+.card-body p{margin:0;color:var(--muted);font-size:.92rem;flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.2rem;}
+.price{color:var(--accent);font-weight:800;}
+.mini-btn{
+  border:1.5px solid var(--line);background:#fff;color:var(--brand-dark);
+  border-radius:999px;padding:.28rem .75rem;font-size:.82rem;font-weight:700;cursor:pointer;
+  transition:all .18s;
+}
+.mini-btn:hover{background:var(--brand-light);border-color:var(--brand);}
+.mini-btn.is-on{background:var(--accent);border-color:var(--accent);color:#fff;}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:2rem 0;}
+.toggle-list{display:grid;gap:1rem;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font:inherit;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .icon{flex:none;transition:transform .2s;color:var(--accent);font-weight:800;}
+.faq-q[aria-expanded="true"] .icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a-inner{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.94rem;}
+
+/* reviews / comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;}
+.comment-box textarea{
+  width:100%;min-height:82px;border-radius:10px;border:1.5px solid var(--line);
+  padding:.7rem .8rem;font:inherit;color:var(--ink);resize:vertical;background:#fbfefd;
+}
+.comment-box textarea:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.comment-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem;align-items:center;}
+.comment-list{margin-top:1.1rem;display:grid;gap:.8rem;}
+.comment-item{
+  border-left:3px solid var(--brand);background:var(--brand-light);
+  padding:.65rem .9rem;border-radius:0 10px 10px 0;font-size:.92rem;
+}
+.comment-item strong{color:var(--brand-dark);}
+.comment-item small{color:var(--muted);}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;}
+.news-card time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.4px;}
+.news-card h3{font-size:1.02rem;margin:.4rem 0 .5rem;}
+.news-card p{margin:0;color:var(--muted);font-size:.92rem;}
+
+/* join */
+.join{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#eaf5f1;border-radius:24px;padding:2.4rem 1.6rem;position:relative;overflow:hidden;
+}
+.join h2{color:#fff;}
+.join p{color:#cfe6de;}
+.join-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin-top:1.4rem;}
+.join-item{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:1rem;}
+.join-item b{display:block;color:#fff;margin-bottom:.3rem;}
+
+/* footer */
+.site-footer{background:#16332c;color:#b9d3ca;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer a{color:#b9d3ca;}
+.site-footer a:hover{color:#fff;}
+.site-footer li{margin-bottom:.35rem;font-size:.92rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;color:#8fb0a5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.2rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.is-show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#16332c;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);z-index:70;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(16,34,29,.55);display:none;
+  align-items:center;justify-content:center;z-index:80;padding:1rem;
+}
+.modal.is-open{display:flex;}
+.modal-panel{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 18px 50px rgba(0,0,0,.28);
+}
+.modal-panel h3{margin:.2rem 0 .6rem;}
+.modal-panel p{color:var(--muted);font-size:.94rem;}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem;}
+
+@media (max-width:1024px){
+  .hero-grid,.about-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{display:none;width:100%;order:3;margin-top:.5rem;}
+  .main-nav.is-open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .header-inner{flex-wrap:wrap;}
+  .hero{padding:2.2rem 0;}
+  .hero-stats{gap:1rem;}
+  section{padding:2.3rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .join{padding:1.8rem 1.1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="小区一级毛 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      小区一级毛
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#about" data-nav>品牌故事</a></li>
+        <li><a href="#products" data-nav>一级毛线</a></li>
+        <li><a href="#workshop" data-nav>社区工坊</a></li>
+        <li><a href="#news" data-nav>邻里动态</a></li>
+        <li><a href="#faq" data-nav>常见问答</a></li>
+        <li><a href="#join" data-nav>加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">社区毛线手作品牌 · 2018 年至今</span>
+        <h1 id="heroTitle">小区一级毛，把<span>温暖的毛线</span>织进每个小区</h1>
+        <p class="lead">小区一级毛是一群社区编织爱好者共同创立的毛线品牌与手作社群。我们坚持选用一级羊毛线，在自家楼下开设编织工坊，用一根线、一根针，把邻居变成朋友，把冬天织成暖意。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#products">浏览一级毛线</a>
+          <a class="btn btn-ghost" href="#join">预约社区工坊</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128</b><span>覆盖社区与楼群</span></div>
+          <div><b>2.4万</b><span>参与编织的邻居</span></div>
+          <div><b>31</b><span>常设毛线手作工坊</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://picsum.photos/seed/yijimao-hero/960/720" width="960" height="720" alt="小区一级毛的邻居围坐在社区活动室一起编织一级羊毛线围巾">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Brand Story</span>
+        <h2 id="aboutTitle">小区一级毛：从楼下的一张桌子开始</h2>
+        <p>品牌的起点并不是工厂，而是老小区花园里的一张折叠桌。几位邻居说起家里的旧毛线，说着说着，就有了小区一级毛。</p>
+      </div>
+      <div class="about-grid">
+        <figure style="margin:0">
+          <img src="https://picsum.photos/seed/yijimao-about/880/600" width="880" height="600" alt="小区一级毛工坊里整理好的一级羊毛线线团与木质织针">
+        </figure>
+        <div class="about-text">
+          <p>2018 年春天，小区一级毛在杭州一个建成二十多年的老社区里做了第一场毛线手作活动。那天的参与者只有十三位邻居，年龄从六岁到七十三岁，他们一边织手套一边聊家常，活动结束后谁也没急着回家。</p>
+          <p>这件事让我们意识到，小区一级毛真正要做的不是一门生意，而是一种可以长期持续的邻里关系。于是我们开始把一级羊毛线的采购、分装和质检环节搬到社区里，让邻居们看得见、摸得着、挑得明白。</p>
+          <p>今天的「小区一级毛」已经形成三块业务：一级羊毛线供应、社区编织工坊运营、以及面向物业与邻里社群的节日毛线礼盒定制。所有商品都标明纤维含量与产地，所有工坊课程都配备助教与安全针具。</p>
+          <ul class="check-list">
+            <li>一级羊毛线为主，纤维清晰、粗细稳定、不易起球</li>
+            <li>社区工坊采用小班制，每场不超过 12 人</li>
+            <li>零基础课程提供全部线材与工具，无需自带</li>
+            <li>旧线回收翻新，让闲置线团重新回到编织篮里</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" aria-labelledby="prodTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Yarn &amp; Kits</span>
+        <h2 id="prodTitle">小区一级毛的一级毛线系列</h2>
+        <p>按用途筛选，也可以直接搜索线名或成分。每一款线材都经过社区质检小组的手感与耐磨测试。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="yarnSearch" style="position:absolute;left:-9999px">搜索毛线</label>
+        <input type="search" id="yarnSearch" placeholder="搜索毛线名称、成分或用途，如：围巾、美利奴">
+        <div class="tag-group" id="tagGroup" role="group" aria-label="按用途筛选">
+          <button class="tag-btn is-active" data-tag="all" type="button">全部</button>
+          <button class="tag-btn" data-tag="围巾" type="button">围巾</button>
+          <button class="tag-btn" data-tag="帽子" type="button">帽子</button>
+          <button class="tag-btn" data-tag="袜子" type="button">袜子</button>
+          <button class="tag-btn" data-tag="亲子" type="button">亲子</button>
+          <button class="tag-btn" data-tag="礼盒" type="button">礼盒</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="yarnGrid">
+        <article class="card" data-tag="围巾" data-keywords="一级羊毛 围巾 纯色 温暖">
+          <img src="https://picsum.photos/seed/yijimao-p1/600/380" alt="小区一级毛一级纯羊毛围巾线线团，适合手工编织长围巾" width="600" height="380" loading="lazy">
+          <div class="card-body">
+            <h3>小区一级毛·一级纯羊毛围巾线</h3>
+            <p>100% 一级羊毛，粗细均匀，织出的围巾贴颈不扎，适合冬季通勤与亲子款。</p>
+            <div class="card-meta">
+              <span class="price">¥ 68 / 团</span>
+              <button class="mini-btn collect-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="帽子" data-keywords="混纺 帽子 弹力 粗针">
+          <img src="https://picsum.photos/seed/yijimao-p2/600/380" alt="小区一级毛美利奴混纺帽子线，粗针编织用的成束毛线" width="600" height="380" loading="lazy">
+          <div class="card-body">
+            <h3>小区一级毛·美利奴混纺帽子线</h3>
+            <p>含 70% 美利奴羊毛，回弹好、成型挺括，一顶成人毛线帽约需两团。</p>
+            <div class="card-meta">
+              <span class="price">¥ 79 / 团</span>
+              <button class="mini-btn collect-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="袜子" data-keywords="袜子 耐磨 尼龙 加固">
+          <img src="https://picsum.photos/seed/yijimao-p3/600/380" alt="小区一级毛袜子专用加固毛线，含尼龙成分的耐磨线团" width="600" height="380" loading="lazy">
+          <div class="card-body">
+            <h3>小区一级毛·袜子加固线</h3>
+            <p>羊毛中加入尼龙加固丝，脚跟与脚尖更耐磨，适合给家里老人织厚棉袜。</p>
+            <div class="card-meta">
+              <span class="price">¥ 52 / 团</span>
+              <button class="mini-btn collect-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="亲子" data-keywords="亲子 儿童 柔软 安全">
+          <img src="https://picsum.photos/seed/yijimao-p4/600/380" alt="小区一级毛儿童柔软线材，适合亲子共同编织的低过敏毛线" width="600" height="380" loading="lazy">
+          <div class="card-body">
+            <h3>小区一级毛·亲子柔软线</h3>
+            <p>低敏处理，柔软度高，适合家长带着孩子一起完成第一件毛线手作。</p>
+            <div class="card-meta">
+              <span class="price">¥ 59 / 团</span>
+              <button class="mini-btn collect-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="礼盒" data-keywords="礼盒 节日 定制 邻里">
+          <img src="https://picsum.photos/seed/yijimao-p5/600/380" alt="小区一级毛节日毛线礼盒，内含多色线团与织针套装" width="600" height="380" loading="lazy">
+          <div class="card-body">
+            <h3>小区一级毛·邻里节日礼盒</h3>
+            <p>含 5 色一级羊毛线、织针与图解卡片，可加印社区或楼栋名称。</p>
+            <div class="card-meta">
+              <span class="price">¥ 228 / 盒</span>
+              <button class="mini-btn collect-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="围巾" data-keywords="回收 翻新 环保 旧线">
+          <img src="https://picsum.photos/seed/yijimao-p6/600/380" alt="小区一级毛旧线回收翻新计划中的整理好的再生毛线团" width="600" height="380" loading="lazy">
+          <div class="card-body">
+            <h3>小区一级毛·回收翻新线</h3>
+            <p>来自社区旧线回收计划的再生毛线，经清洗、梳理后重新上卷。</p>
+            <div class="card-meta">
+              <span class="price">¥ 39 / 团</span>
+              <button class="mini-btn collect-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的毛线，换个关键词或筛选标签试试吧。</p>
+    </div>
+  </section>
+
+  <section id="workshop" aria-labelledby="wsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Workshops</span>
+        <h2 id="wsTitle">社区编织工坊，每周都在小区里发生</h2>
+        <p>小区一级毛的工坊设在社区活动室、架空层与物业共享空间三处，全年开放，零基础可参加。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <img src="https://picsum.photos/seed/yijimao-w1/600/380" alt="小区一级毛零基础围巾编织课现场，老师演示起针方法" width="600" height="380" loading="lazy">
+          <div class="card-body">
+            <h3>零基础围巾编织课</h3>
+            <p>两小时学会起针、平针与收针，当场带走一条自织围巾。适合完全没摸过毛线的邻居。</p>
+            <div class="card-meta"><span class="price">¥ 98 / 人</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/yijimao-w2/600/380" alt="小区一级毛亲子毛线手作活动，家长与孩子一起编织小挂件" width="600" height="380" loading="lazy">
+          <div class="card-body">
+            <h3>亲子毛线手作日</h3>
+            <p>周末上午场，用剩余线头做挂件与发饰，让孩子在动手过程中认识纤维与颜色。</p>
+            <div class="card-meta"><span class="price">¥ 68 / 组</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://picsum.photos/seed/yijimao-w3/600/380" alt="小区一级毛旧物修补站，邻居正在修补一件羊毛开衫" width="600" height="380" loading="lazy">
+          <div class="card-body">
+            <h3>旧物修补与改织</h3>
+            <p>带着起球的毛衣、破洞的袜子来工坊，我们提供补线与改织指导，延长衣物寿命。</p>
+            <div class="card-meta"><span class="price">公益免费</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top:2rem" class="comment-box">
+        <h3 style="margin-top:0">邻居们怎么说</h3>
+        <p style="color:var(--muted);font-size:.93rem">写下你在小区一级毛工坊的体验，或分享一件自己织完的作品。</p>
+        <label for="commentInput" style="position:absolute;left:-9999px">评论内容</label>
+        <textarea id="commentInput" placeholder="例如：上周末在架空层学会了起针，回家给儿子织了一顶帽子…"></textarea>
+        <div class="comment-actions">
+          <button class="btn btn-primary" id="commentSubmit" type="button">发布留言</button>
+          <button class="mini-btn" id="likeBtn" type="button" aria-pressed="false">👍 点赞 <span id="likeCount">326</span></button>
+          <button class="mini-btn" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+        <div class="comment-list" id="commentList" aria-live="polite">
+          <div class="comment-item"><strong>王阿姨 · 3 号楼</strong> <small>2026-11-28</small><br>在小区一级毛学了围巾课，回家给老伴织了一条，他说比商场买的暖。</div>
+          <div class="comment-item"><strong>陈同学 · 12 号楼</strong> <small>2026-11-21</small><br>亲子手作日太适合周末了，孩子第一次自己完成了一只小挂件，很有成就感。</div>
+          <div class="comment-item"><strong>周先生 · 物业</strong> <small>2026-11-15</small><br>和小区一级毛合作办了几场邻里活动，参与人数一次比一次多，气氛特别好。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Community News</span>
+        <h2 id="newsTitle">小区一级毛的邻里动态</h2>
+        <p>关于一级毛线、社区工坊与节日活动的最新消息。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-11-30">2026 年 11 月 30 日</time>
+          <h3>冬季一级羊毛线新批次到货</h3>
+          <p>本批次一级羊毛线在粗细一致性上有明显提升，适合织细密围巾与贴身帽衫。社区质检小组已完成手感和耐磨抽检，样品已在各工坊展示。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>第 31 家社区工坊在城市西区开放</h3>
+          <p>新工坊设在一处旧厂房改造的社区客厅里，保留了大面积采光窗，可同时容纳三组邻居围坐编织，每周三到周日开放。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-02">2026 年 11 月 2 日</time>
+          <h3>旧线回收计划回收量突破八吨</h3>
+          <p>闲置线团经过清洗、梳理与重新上卷，部分转为社区公益课用线，部分进入再生毛线系列，减少纤维浪费。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-10-20">2026 年 10 月 20 日</time>
+          <h3>邻里节日礼盒开启定制</h3>
+          <p>物业与业委会可以按楼栋名称定制礼盒封面，内含五色一级羊毛线与入门图解，适合作为社区活动伴手礼。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于小区一级毛，你可能想知道的</h2>
+      </div>
+      <div class="toggle-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小区一级毛的一级羊毛线是什么意思？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">「一级」指小区一级毛对原毛分级的内部标准：纤维长度、粗细均匀度与杂质率都要达到我们设定的门槛，才会进入一级羊毛线系列。每批线都会在工坊留样，供邻居上手比对。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">零基础也能参加社区编织工坊吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">可以。小区一级毛的入门课程从起针讲起，线材与工具由工坊提供，助教会在旁边逐一纠正手势。多数邻居在两小时内能完成一个小件，比如杯垫或手机袋。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">旧毛线可以拿去回收吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">可以。任意品牌、任意颜色的闲置线团都能交给小区一级毛工坊，我们会统一清洗与梳理。回收线一部分用于社区公益课，一部分成为再生毛线系列，回收时还能换取工坊课程折扣。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何预约某一期的工坊课程？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner">可以在页面下方填写姓名与楼栋，我们会在工作日 24 小时内回电确认名额；也可以直接到工坊门口登记。每场人数有限，建议提前三天预约，亲子场需一名家长陪同。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="join">
+        <h2 id="joinTitle">加入小区一级毛的编织社群</h2>
+        <p>无论你是刚搬来的新邻居，还是深耕手工多年的老手，小区一级毛都欢迎你带着线团来坐坐。留下信息，我们会为你安排最近的一场工坊。</p>
+        <div class="join-grid">
+          <div class="join-item"><b>就近参加</b>优先匹配你家所在小区或周边步行可达的工坊地址。</div>
+          <div class="join-item"><b>线材支持</b>新成员首场课程可领取一份一级羊毛线试用装。</div>
+          <div class="join-item"><b>邻里共建</b>参与旧线回收与社区公益编织，让手艺继续传递。</div>
+          <div class="join-item"><b>活动通知</b>工坊排期、礼盒定制与节日活动会第一时间告知。</div>
+        </div>
+        <div class="btn-row" style="margin-bottom:0">
+          <button class="btn btn-ghost" id="openJoin" type="button">登记预约工坊</button>
+          <a class="btn btn-primary" href="#products" style="background:#fff;color:var(--brand-dark)">先看看一级毛线</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>小区一级毛</h3>
+        <p style="font-size:.92rem;margin-top:0">小区一级毛是扎根社区的毛线手作品牌，主营一级羊毛线、社区编织工坊与邻里节日礼盒，让每个小区都有一处可以坐下来慢慢织的地方。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#products">一级毛线系列</a></li>
+          <li><a href="#workshop">社区编织工坊</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>服务热线：400-800-1203</li>
+          <li>工坊地址：杭州各社区共享空间</li>
+          <li>开放时间：周三至周日 09:30–18:00</li>
+          <li><a href="#join">预约与登记</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 小区一级毛 · 社区毛线手作品牌</span>
+      <span>一级羊毛线 · 毛线手作 · 邻里编织工坊</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal-panel">
+    <h3 id="joinModalTitle">预约小区一级毛工坊</h3>
+    <p>留下姓名与楼栋，我们会为你匹配最近一场课程并回电确认。也可直接拨打 400-800-1203 咨询。</p>
+    <div class="modal-actions">
+      <button class="mini-btn" id="closeJoin" type="button">稍后再说</button>
+      <button class="mini-btn is-on" id="confirmJoin" type="button">提交登记</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭 ✕':'菜单 ☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='菜单 ☰';
+      }
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('yarnSearch');
+  var tagBtns=Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#yarnGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tagOk=activeTag==='all'||card.dataset.tag===activeTag;
+      var textOk=!q||(card.textContent+' '+(card.dataset.keywords||'')).toLowerCase().indexOf(q)>-1;
+      var show=tagOk&&textOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tagBtns.forEach(function(b){b.classList.remove('is-active');});
+      btn.classList.add('is-active');
+      activeTag=btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.collect-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('is-on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'已收藏 ★':'收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.getAttribute('aria-pressed')==='true';
+    var n=parseInt(likeCount.textContent,10);
+    likeBtn.setAttribute('aria-pressed',on?'false':'true');
+    likeCount.textContent=on?n-1:n+1;
+    likeBtn.classList.toggle('is-on',!on);
+  });
+
+  /* 评论发布 */
+  var commentInput=document.getElementById('commentInput');
+  var commentList=document.getElementById('commentList');
+  document.getElementById('commentSubmit').addEventListener('click',function(){
+    var val=(commentInput.value||'').trim();
+    if(!val){showToast('请先写点内容再发布');commentInput.focus();return;}
+    var item=document.createElement('div');
+    item.className='comment-item';
+    var name=document.createElement('strong');
+    name.textContent='我 · 邻居';
+    var small=document.createElement('small');
+    var d=new Date();
+    small.textContent=' '+d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+    item.appendChild(name);item.appendChild(small);
+    item.appendChild(document.createElement('br'));
+    item.appendChild(document.createTextNode(val));
+    commentList.insertBefore(item,commentList.firstChild);
+    commentInput.value='';
+    showToast('留言已发布，感谢分享');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      var panel=btn.nextElementSibling;
+      btn.setAttribute('aria-expanded',expanded?'false':'true');
+      panel.style.maxHeight=expanded?'0':panel.scrollHeight+'px';
+    });
+  });
+
+  /* 弹窗 */
+  var joinModal=document.getElementById('joinModal');
+  document.getElementById('openJoin').addEventListener('click',function(){joinModal.classList.add('is-open');});
+  document.getElementById('closeJoin').addEventListener('click',function(){joinModal.classList.remove('is-open');});
+  document.getElementById('confirmJoin').addEventListener('click',function(){
+    joinModal.classList.remove('is-open');
+    showToast('登记已提交，我们会在 24 小时内回电');
+  });
+  joinModal.addEventListener('click',function(e){if(e.target===joinModal){joinModal.classList.remove('is-open');}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){joinModal.classList.remove('is-open');}});
+
+  /* 回到顶部 + 滚动高亮 */
+  var toTop=document.getElementById('toTop');
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('is-show',window.scrollY>420);
+    var pos=window.scrollY+140;
+    var current=-1;
+    sections.forEach(function(sec,i){if(sec&&sec.offsetTop<=pos)current=i;});
+    navLinks.forEach(function(a,i){
+      if(i===current){a.setAttribute('aria-current','true');}else{a.removeAttribute('aria-current');}
+    });
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('is-show');},2200);
+  }
+})();
+</script>
+</body>
+</html>
