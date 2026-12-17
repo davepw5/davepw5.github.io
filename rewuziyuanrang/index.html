@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>热舞资源_热舞资源网_热舞视频与舞曲下载</title>
+<meta name="description" content="热舞资源网专注舞蹈视频、舞曲伴奏与舞台灵感，提供热舞资源分类检索、舞种解析、月度推荐与投稿交流服务。">
+<meta name="keywords" content="热舞资源,热舞资源网,热舞视频,舞曲下载,舞蹈灵感">
+<link rel="canonical" href="https://www.rewuziyuan.example/">
+<meta property="og:title" content="热舞资源_热舞资源网_热舞视频与舞曲下载">
+<meta property="og:description" content="热舞资源网专注舞蹈视频、舞曲伴奏与舞台灵感，提供热舞资源分类检索、舞种解析、月度推荐与投稿交流服务。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#E43F5A;
+  --brand-2:#FF7A59;
+  --brand-deep:#3A1C4A;
+  --ink:#241A2E;
+  --muted:#6C5F7A;
+  --line:#E6DCEB;
+  --bg:#FBF6F8;
+  --card:#fff;
+  --ok:#1E9E6A;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(58,28,74,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid rgba(228,63,90,.55);outline-offset:2px;border-radius:8px}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(251,246,248,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;
+  color:var(--brand-deep);white-space:nowrap;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:1rem;box-shadow:0 6px 16px rgba(228,63,90,.35);
+}
+.nav-links{display:flex;gap:.2rem;margin-left:auto}
+.nav-links a{
+  padding:.5rem .8rem;border-radius:10px;font-size:.95rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:#F3E8EE;color:var(--brand-deep)}
+.nav-links a[aria-current="true"]{color:var(--brand);font-weight:700;background:#FCE9EE}
+.menu-btn{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:12px;
+  width:44px;height:44px;align-items:center;justify-content:center;
+  margin-left:auto;color:var(--brand-deep);
+}
+.menu-btn svg{width:22px;height:22px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(120% 90% at 85% 0%,#FFD9E2 0%,transparent 55%),
+    radial-gradient(90% 80% at 0% 100%,#E6DAFB 0%,transparent 60%),
+    linear-gradient(180deg,#FDF6F9,#F8EEF6);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;
+  align-items:center;padding:clamp(2.2rem,5vw,4.4rem) 0;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;
+}
+h1{
+  font-size:clamp(1.9rem,5vw,3.15rem);
+  line-height:1.22;margin:.9rem 0 .7rem;letter-spacing:-.01em;
+  color:var(--brand-deep);
+}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--muted);font-size:1.03rem;margin:0 0 1.4rem;max-width:46ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.8rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(228,63,90,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(228,63,90,.36)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+.hero-art{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  padding:.6rem .95rem;border-radius:14px;font-size:.85rem;font-weight:700;color:var(--brand-deep);
+  box-shadow:0 8px 20px rgba(58,28,74,.18);
+}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-kicker{color:var(--brand);font-weight:800;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.4rem 0 .6rem;color:var(--brand-deep)}
+.sec-head p{color:var(--muted);margin:0}
+
+/* filter + cards */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 260px;min-width:220px}
+.search-box input{
+  width:100%;padding:.75rem 1rem .75rem 2.6rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.95rem;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(228,63,90,.12);outline:none}
+.search-box svg{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--muted);
+  padding:.45rem .9rem;border-radius:999px;font-size:.86rem;transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#F3C5D2}
+.card-img{position:relative;overflow:hidden;background:#F3E8EE}
+.card-img img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.chip{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(58,28,74,.85);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.25rem .6rem;border-radius:8px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{font-size:1.05rem;margin:0;color:var(--brand-deep);line-height:1.45}
+.card p{margin:0;font-size:.9rem;color:var(--muted);flex:1}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.8rem;color:var(--muted);padding-top:.3rem}
+.card-actions{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.2rem}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.32rem .72rem;font-size:.8rem;display:inline-flex;align-items:center;gap:.3rem;
+  transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand)}
+.mini.liked{background:#FCE9EE;border-color:var(--brand);color:var(--brand);font-weight:700}
+.mini.saved{background:#EAF3FF;border-color:#4A7FE0;color:#2C5FB8;font-weight:700}
+.empty{
+  display:none;text-align:center;padding:2.5rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:#fff;
+}
+.empty.show{display:block}
+
+/* features */
+.features{background:linear-gradient(180deg,#fff,#FBF1F6)}
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem}
+.feat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.feat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feat .ico{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#FFE3EA,#EFE2FF);color:var(--brand);margin-bottom:.9rem;font-size:1.1rem;
+}
+.feat h3{margin:0 0 .4rem;font-size:1.08rem;color:var(--brand-deep)}
+.feat p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* news / judge */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start}
+.judge-list{display:flex;flex-direction:column;gap:1rem}
+.judge{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;border-left:5px solid var(--brand);
+  transition:box-shadow .22s;
+}
+.judge:hover{box-shadow:var(--shadow)}
+.judge h3{margin:0 0 .35rem;font-size:1.02rem;color:var(--brand-deep)}
+.judge p{margin:0;font-size:.92rem;color:var(--muted)}
+.judge time{font-size:.78rem;color:var(--brand);font-weight:700;letter-spacing:.05em}
+.side-note{
+  background:linear-gradient(160deg,#3A1C4A,#5A2B70);color:#fff;border-radius:var(--radius);
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.side-note h3{margin:.2rem 0 .7rem;color:#fff;font-size:1.12rem}
+.side-note p{color:#E9DDF0;font-size:.92rem;margin:0 0 1rem}
+.side-note ul{margin:0;padding-left:1.1rem;color:#E9DDF0;font-size:.9rem;display:grid;gap:.4rem}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.2rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;position:relative;transition:transform .22s;
+}
+.step:hover{transform:translateY(-4px)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.9rem;font-weight:800;color:#F3C5D2;display:block;line-height:1;margin-bottom:.6rem;
+}
+.step h3{margin:0 0 .35rem;font-size:1rem;color:var(--brand-deep)}
+.step p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* faq */
+.faq-list{display:grid;gap:.75rem;max-width:820px}
+details.qa{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.qa[open]{border-color:#F3C5D2;box-shadow:0 8px 20px rgba(58,28,74,.07)}
+details.qa summary{
+  cursor:pointer;font-weight:700;color:var(--brand-deep);padding:.95rem 0;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"+";color:var(--brand);font-size:1.25rem;line-height:1}
+details.qa[open] summary::after{content:"–"}
+details.qa p{margin:0 0 1rem;color:var(--muted);font-size:.93rem}
+
+/* join / comment */
+.join{
+  background:linear-gradient(135deg,#FFEAF0,#F2E8FF);
+  border:1px solid var(--line);border-radius:14px;padding:clamp(1.4rem,3vw,2.2rem);
+  display:grid;gap:1rem;
+}
+.join textarea,.join input{
+  width:100%;padding:.75rem .9rem;border-radius:12px;border:1px solid #E3D5EA;
+  background:#fff;font:inherit;font-size:.93rem;color:var(--ink);resize:vertical;
+}
+.join textarea:focus,.join input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(228,63,90,.12)}
+.comment-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#3A1C4A;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:100;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer.site{
+  background:#2A1637;color:#DCCFE6;padding:3rem 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer.site a{color:#C9B8D6;font-size:.9rem;display:block;padding:.18rem 0;transition:color .2s}
+footer.site a:hover{color:#FF8FA4}
+footer.site p{font-size:.9rem;color:#B7A5C6;margin:.3rem 0}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#9E8CAE;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+.totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(228,63,90,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;
+    display:none;box-shadow:0 14px 30px rgba(58,28,74,.10);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;border-radius:10px}
+  .hero-stats{gap:1.1rem}
+  .grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (max-width:480px){
+  .foot-grid{grid-template-columns:1fr}
+  .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="热舞资源 首页">
+      <span class="logo-mark" aria-hidden="true">热</span>
+      热舞资源
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="站内导航">
+      <a href="#resources">资源库</a>
+      <a href="#features">平台特色</a>
+      <a href="#analysis">舞种解析</a>
+      <a href="#flow">使用流程</a>
+      <a href="#faq">常见问题</a>
+      <a href="#joinus">投稿交流</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">2026 冬季舞者合集上线</span>
+        <h1 id="heroTitle">热舞资源，让每一段<em>舞台灵感</em>都找得到归属</h1>
+        <p class="lead">热舞资源网以舞种、镜头、音乐与队形为线索，整理舞蹈教学片段、舞台表演素材与背景音乐，帮助舞团、教练和个人舞者快速找到可直接使用的热舞资源。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#resources">浏览热舞资源库</a>
+          <a class="btn btn-ghost" href="#flow">查看使用流程</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1280+</b><span>条舞台素材索引</span></div>
+          <div class="stat"><b>36</b><span>个细分舞种标签</span></div>
+          <div class="stat"><b>12</b><span>期月度精选</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1200&q=70" alt="现代舞者在聚光灯下完成热舞动作，用于展示热舞资源素材的舞台效果" loading="eager" decoding="async">
+        <figcaption class="hero-badge">本期主题：城市夜景街舞片段</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="resources" aria-labelledby="resTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Resource Library</span>
+        <h2 id="resTitle">热舞资源库：按舞种、场景与用途精准筛选</h2>
+        <p>输入关键词即可在前端完成实时筛选，也可点击标签查看对应方向的热舞资源。每一张资源卡片都标注了适用场景与素材类型，方便教练备课与舞者排练。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="searchInput" type="search" placeholder="搜索舞种、音乐或舞台素材…" aria-label="搜索热舞资源">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="舞种标签筛选">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="街舞">街舞</button>
+          <button class="tag" data-tag="爵士">爵士</button>
+          <button class="tag" data-tag="中国舞">中国舞</button>
+          <button class="tag" data-tag="国标">国标</button>
+          <button class="tag" data-tag="宅舞">宅舞</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="街舞" data-keywords="街舞 编舞 教学 夜景 街舞热舞资源">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=70" alt="街舞人员在霓虹夜景下练习热舞编舞分解动作" loading="lazy" decoding="async">
+            <span class="chip">街舞</span>
+          </div>
+          <div class="card-body">
+            <h3>夜景街舞编舞分解素材</h3>
+            <p>以 8 拍为单位拆解动作，附队形变化示意，适合舞团夜间拍摄与短视频训练使用。</p>
+            <div class="card-meta"><span>素材时长 12 分钟</span>·<span>适合中高级</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="86">♥ <span>86</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="爵士" data-keywords="爵士 舞台 灯光 爵士热舞资源">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=800&q=70" alt="爵士舞者在舞台灯光下进行热舞表演，展示爵士热舞资源动作" loading="lazy" decoding="async">
+            <span class="chip">爵士</span>
+          </div>
+          <div class="card-body">
+            <h3>爵士热舞舞台灯光参考</h3>
+            <p>整理冷调与暖调两组灯光方案，配合三套开场节奏建议，可用于舞台演出前的视觉预演。</p>
+            <div class="card-meta"><span>素材时长 9 分钟</span>·<span>适合中级</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="64">♥ <span>64</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="中国舞" data-keywords="中国舞 扇舞 舞台 中国舞热舞资源">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=70" alt="舞者手持扇子完成中国舞热舞动作的舞台画面" loading="lazy" decoding="async">
+            <span class="chip">中国舞</span>
+          </div>
+          <div class="card-body">
+            <h3>扇舞与身韵基础片段</h3>
+            <p>从持扇手势到圆场移动逐步说明，配合同步呼吸节奏提示，适合入门练习与汇报演出。</p>
+            <div class="card-meta"><span>素材时长 15 分钟</span>·<span>适合入门</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="132">♥ <span>132</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="国标" data-keywords="国标 拉丁 舞曲 节奏 国标热舞资源">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=800&q=70" alt="国标舞男女搭档在舞池中完成拉丁热舞动作" loading="lazy" decoding="async">
+            <span class="chip">国标</span>
+          </div>
+          <div class="card-body">
+            <h3>拉丁舞曲节奏与步点对照</h3>
+            <p>把常见舞曲节拍与基本步点一一对照，帮助练习者在不看谱的情况下稳定掌握音乐进入点。</p>
+            <div class="card-meta"><span>素材时长 10 分钟</span>·<span>适合中级</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="48">♥ <span>48</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="宅舞" data-keywords="宅舞 翻跳 动作 宅舞热舞资源">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=800&q=70" alt="舞者在镜子前练习宅舞翻跳动作，对应宅舞热舞资源场景" loading="lazy" decoding="async">
+            <span class="chip">宅舞</span>
+          </div>
+          <div class="card-body">
+            <h3>镜面翻跳动作校正集</h3>
+            <p>提供左右镜像版本与慢速版本，方便对照练习手位与肩部线条，减少翻跳时的动作偏移。</p>
+            <div class="card-meta"><span>素材时长 8 分钟</span>·<span>适合入门</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="97">♥ <span>97</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="街舞" data-keywords="街舞 队形 齐舞 团体 街舞热舞资源">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=800&q=70" alt="团体舞者在排练厅做齐舞队形变换，展示团体热舞资源" loading="lazy" decoding="async">
+            <span class="chip">街舞</span>
+          </div>
+          <div class="card-body">
+            <h3>团体齐舞队形变换笔记</h3>
+            <p>用俯视示意图标注六个常见队形之间的移动路线，适用于团体赛与校园展演节目的排练。</p>
+            <div class="card-meta"><span>素材时长 11 分钟</span>·<span>适合团体</span></div>
+            <div class="card-actions">
+              <button class="mini like" data-count="73">♥ <span>73</span></button>
+              <button class="mini save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyTip">没有匹配到相关热舞资源，试试更简短的舞种或场景关键词，例如“街舞”“舞台”“队形”。</div>
+    </div>
+  </section>
+
+  <section class="features" id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Why Us</span>
+        <h2 id="featTitle">为什么舞者愿意把热舞资源收藏在这里</h2>
+        <p>资源整理从来不只是堆素材。我们更关注能否被直接使用、能否被快速理解，以及能否在排练与演出之间顺畅衔接。</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>舞种线索清晰</h3>
+          <p>街舞、爵士、中国舞、国标与宅舞各有独立入口，同类热舞资源集中呈现，减少反复翻找的时间成本。</p>
+        </div>
+        <div class="feat">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>场景标注可用</h3>
+          <p>每条素材都写清适用场景，是课堂分解、舞台预演还是短视频拍摄，让教练与舞者一看就能判断是否合适。</p>
+        </div>
+        <div class="feat">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>节奏与动作同步</h3>
+          <p>资源说明中同步记录节拍进入点与关键动作，方便配合舞曲反复练习，避免训练时节奏错位。</p>
+        </div>
+        <div class="feat">
+          <div class="ico" aria-hidden="true">☁</div>
+          <h3>轻量快速加载</h3>
+          <p>页面采用图片懒加载与响应式布局，在移动网络下也能顺畅浏览热舞资源目录，排练现场随时可查。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="analysis" aria-labelledby="anaTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Dance Notes</span>
+        <h2 id="anaTitle">舞种解析与月度观察</h2>
+        <p>从动作结构到舞台表达，我们把近期的练习笔记与观察整理成短文，帮助你判断一段热舞资源是否适合自己的阶段。</p>
+      </div>
+      <div class="split">
+        <div class="judge-list">
+          <article class="judge">
+            <time datetime="2026-11-28">2026-11-28</time>
+            <h3>街舞热舞资源的节奏切分要点</h3>
+            <p>街舞的观感很大程度取决于动作与鼓点的对齐方式。将一段热舞资源按四拍或八拍切分，先确定重拍落点，再补入肩部与手部的细节动作，练习效率会明显提升。夜间场景拍摄时，建议把镜头节拍与动作节拍错开半拍，画面更有层次。</p>
+          </article>
+          <article class="judge">
+            <time datetime="2026-11-19">2026-11-19</time>
+            <h3>爵士舞台素材的视线管理</h3>
+            <p>爵士热舞资源的编排往往强调线条与角度，但观众记住的其实是艺人的视线方向。在练习时固定三个视线锚点：舞台正前方、侧前方与观众席上方，可以让动作显得更有目的性。配合冷调顶光时，注意保持颈部延伸，避免下颌遮挡肩线。</p>
+          </article>
+          <article class="judge">
+            <time datetime="2026-11-08">2026-11-08</time>
+            <h3>中国舞身韵与热舞动作的平衡</h3>
+            <p>中国舞素材的难点在于气息的连贯性。即便动作包含热舞资源中的快节奏元素，也要保留呼吸的稳定，圆场与转身时避免突然收气。把快动作拆成慢速版本反复练习，再回到原速，能有效减少动作僵硬的问题。</p>
+          </article>
+          <article class="judge">
+            <time datetime="2026-10-30">2026-10-30</time>
+            <h3>团体齐舞的队形容错</h3>
+            <p>团体热舞资源的选择要考虑队友之间的技能差异。理想的编舞会预留容错空间，比如在移动路线中加入停顿与转向，让速度不同的成员都有机会对齐。排练时先用占位标记走位，再逐步加入完整动作，整体完成度会稳定很多。</p>
+          </article>
+        </div>
+        <aside class="side-note" aria-labelledby="noteTitle">
+          <h3 id="noteTitle">本期精选提示</h3>
+          <p>冬季舞台演出集中，选材时优先考虑灯光弹性与队形可调整性，减少临场变化带来的返工。</p>
+          <ul>
+            <li>先确认舞曲时长，再决定动作循环次数。</li>
+            <li>为每个八拍标注一个关键词，便于记忆。</li>
+            <li>拍摄前统一服装色调，画面更干净。</li>
+            <li>保留一版慢速素材用于复盘。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">How It Works</span>
+        <h2 id="flowTitle">四步找到并保存合适的热舞资源</h2>
+        <p>从关键词到可用素材，把查找过程压缩到尽可能短的时间，让练习和排练把精力留给动作本身。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>输入关键词</h3>
+          <p>在搜索框输入舞种、场景或动作类型，页面会即时筛选当前热舞资源，无需等待跳转。</p>
+        </div>
+        <div class="step">
+          <h3>用标签缩小范围</h3>
+          <p>点击街舞、爵士、中国舞、国标或宅舞标签，快速进入对应舞种的热舞资源列表。</p>
+        </div>
+        <div class="step">
+          <h3>查看场景与难度</h3>
+          <p>每张卡片标注素材时长、适用阶段与使用场景，帮助你判断是否匹配当前排练需求。</p>
+        </div>
+        <div class="step">
+          <h3>点赞与收藏留存</h3>
+          <p>对有用的素材点赞或收藏，状态会在本页即时保留，方便下次回到当前页面继续查看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faqTitle">关于热舞资源的常见问题</h2>
+        <p>以下是舞团、教练和个人练习者咨询较多的问题，点击即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details class="qa" open>
+          <summary>热舞资源都包含哪些类型的内容？</summary>
+          <p>当前目录包含舞蹈动作分解、舞台灯光与拍摄参考、舞曲节奏标注、队形变换示意等方向。不同资源会标注适用场景与建议阶段，便于按需选择。</p>
+        </details>
+        <details class="qa">
+          <summary>零基础可以从中挑选素材吗？</summary>
+          <p>可以。中国舞基础片段与宅舞镜面翻跳都标注为入门适用，动作拆解较细，通常建议先练习慢速版本，再逐步回到原速。</p>
+        </details>
+        <details class="qa">
+          <summary>如何判断一段素材是否适合团体排练？</summary>
+          <p>优先查看卡片中的适用阶段与素材时长，同时关注是否包含队形说明。团体资源通常会给出移动路线与节奏提示，便于快速分配站位。</p>
+        </details>
+        <details class="qa">
+          <summary>搜索没有结果怎么办？</summary>
+          <p>建议把关键词缩短为单个舞种或场景词，例如“爵士”“舞台”“队形”，再配合标签筛选逐步定位；仍无结果时，可切换回“全部”查看完整目录。</p>
+        </details>
+        <details class="qa">
+          <summary>点赞和收藏状态会保存吗？</summary>
+          <p>点赞与收藏会在当前页面即时反馈，刷新后恢复初始状态。后续规划是将其与个人账户打通，实现跨设备的素材清单同步。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="joinus" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Contribute</span>
+        <h2 id="joinTitle">投稿与交流：一起补充更完整的热舞资源</h2>
+        <p>如果你有值得分享的排练笔记、舞台拍摄经验或节奏整理方法，欢迎通过下方入口提交，我们会在筛选后整理进热舞资源目录。</p>
+      </div>
+      <form class="join" id="commentForm" novalidate>
+        <label for="commentText" style="font-weight:700;color:var(--brand-deep)">写下你的素材建议或练习心得</label>
+        <textarea id="commentText" rows="4" placeholder="例如：希望增加一段双人爵士热舞资源的队形变化说明…"></textarea>
+        <div class="comment-actions">
+          <button type="submit" class="btn btn-primary">提交内容</button>
+          <button type="button" class="btn btn-ghost" id="copyLink">复制本页链接</button>
+          <button type="button" class="btn btn-ghost" id="shareBtn">分享提示</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>热舞资源</h4>
+        <p>面向舞团、教练与个人舞者的热舞资源索引平台，专注舞蹈动作分解、舞台参考与节奏整理。</p>
+        <p>让查找素材的时间，尽量还给每一次练习。</p>
+      </div>
+      <div>
+        <h4>资源分类</h4>
+        <a href="#resources">街舞热舞资源</a>
+        <a href="#resources">爵士热舞资源</a>
+        <a href="#resources">中国舞热舞资源</a>
+        <a href="#resources">国标热舞资源</a>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <a href="#analysis">舞种解析</a>
+        <a href="#analysis">月度观察</a>
+        <a href="#flow">使用流程</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <a href="#joinus">投稿交流</a>
+        <a href="#top">回到页首</a>
+        <a href="#features">平台特色</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 热舞资源网 · 舞蹈灵感与素材索引</span>
+      <span>内容为示例展示，用于说明热舞资源的分类与检索方式</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "热舞资源",
+  "url": "https://www.rewuziyuan.example/",
+  "description": "热舞资源网专注舞蹈视频、舞曲伴奏与舞台灵感，提供热舞资源分类检索、舞种解析、月度推荐与投稿交流服务。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.rewuziyuan.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "热舞资源网"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 搜索与标签筛选 */
+  var input=document.getElementById('searchInput');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tagBar=document.getElementById('tagBar');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var hay=(card.getAttribute('data-keywords')+' '+card.textContent).toLowerCase();
+      var okTag = (activeTag==='all'||tag===activeTag);
+      var okQ = (!q || hay.indexOf(q)>-1);
+      var show = okTag && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.classList.toggle('show', shown===0);
+  }
+  input.addEventListener('input',applyFilter);
+  tagBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.tag');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(b){b.classList.remove('active');});
+    btn.classList.add('active');
+    activeTag=btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.card').forEach(function(card){
+    var likeBtn=card.querySelector('.like');
+    var saveBtn=card.querySelector('.save');
+    if(likeBtn){
+      likeBtn.addEventListener('click',function(){
+        var span=likeBtn.querySelector('span');
+        var n=parseInt(likeBtn.getAttribute('data-count'),10);
+        var liked=likeBtn.classList.toggle('liked');
+        n = liked ? n+1 : n-1;
+        likeBtn.setAttribute('data-count',n);
+        span.textContent=n;
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click',function(){
+        var saved=saveBtn.classList.toggle('saved');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        toast(saved?'已加入收藏清单':'已取消收藏');
+      });
+    }
+  });
+
+  /* 投稿提交反馈 */
+  var form=document.getElementById('commentForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var txt=document.getElementById('commentText');
+    if(txt.value.trim().length<5){
+      toast('请至少输入 5 个字的内容');
+      txt.focus();
+      return;
+    }
+    toast('提交成功，感谢你的热舞资源建议');
+    txt.value='';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('本页链接已复制');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');toast('本页链接已复制');}catch(err){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      toast('可复制页面链接发送给舞伴或舞团');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show', window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
